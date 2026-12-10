@@ -1,0 +1,9 @@
+tensorflow==2.22.0
+numpy
+pandas
+scikit-learn
+streamlit
+matplotlib
+seaborn
+tensorboard
+ipykernel
